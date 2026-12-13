@@ -1,0 +1,139 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Galaxy Defender X</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/galaxy.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+			<header id="header" class="alt">
+				<h1><a href="index.html">Galaxy Defender X</a></h1>
+				<nav><a href="#menu">Menu</a></nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Menu</h2>
+					<ul class="links">
+						<li><a href="#mission">Mission</a></li>
+						<li><a href="#enemies">Enemy Intel</a></li>
+						<li><a href="#controls">Controls</a></li>
+						<li><a href="generic.html">About the Game</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="banner">
+				<div class="inner">
+					<div class="logo"><span class="icon solid fa-rocket"></span></div>
+					<h2>Galaxy Defender X</h2>
+					<p>A fast-paced arcade defense mission built in Python and Pygame</p>
+				</div>
+			</section>
+
+			<section id="wrapper">
+				<section id="one" class="wrapper spotlight style1">
+					<div class="inner">
+						<div class="screen-frame" aria-label="Stylized preview of a space battle">
+							<div class="laser-preview"></div>
+							<div class="ship-preview"></div>
+						</div>
+						<div class="content" id="mission">
+							<h2 class="major">Defend the sector</h2>
+							<p>Pilot the cyan defense ship through an endless enemy onslaught. Fire yellow lasers, dodge incoming attacks, and keep your hull in fighting condition as the enemy level rises.</p>
+							<a href="#controls" class="special">View controls</a>
+						</div>
+					</div>
+				</section>
+
+				<section id="two" class="wrapper alt spotlight style2">
+					<div class="inner">
+						<div class="content" id="enemies">
+							<h2 class="major">Know the enemy</h2>
+							<p>Every victory earns 100 points and adds to your score. The level increases after every 1,000 points, bringing stronger battles to the 800 x 600 battlefield.</p>
+							<a href="#score" class="special">View scoring system</a>
+						</div>
+						<a href="#enemies" class="image"><img src="images/pic02.jpg" alt="Galaxy background" /></a>
+					</div>
+				</section>
+
+				<section id="three" class="wrapper spotlight style3">
+					<div class="inner">
+						<a href="#controls" class="image"><img src="images/pic03.jpg" alt="Dark space" /></a>
+						<div class="content" id="controls">
+							<h2 class="major">Flight controls</h2>
+							<div class="controls">
+								<div class="control-row"><span>Move left</span><kbd>Left Arrow</kbd></div>
+								<div class="control-row"><span>Move right</span><kbd>Right Arrow</kbd></div>
+								<div class="control-row"><span>Fire laser</span><kbd>Space</kbd></div>
+								<div class="control-row"><span>Pause</span><kbd>P</kbd></div>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="four" class="wrapper alt style1">
+					<div class="inner">
+						<h2 class="major">Mission brief</h2>
+						<p>Galaxy Defender X combines classic arcade survival with escalating difficulty and a clear score progression.</p>
+						<div class="mission-grid" id="score">
+							<div class="mission-card">
+								<span class="stat">100</span>
+								<p><strong>Points per enemy</strong><br />Destroyed targets trigger an orange explosion.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">1,000</span>
+								<p><strong>Points per level</strong><br />Reach 1,000 points to advance to level 2.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">100 HP</span>
+								<p><strong>Maximum hull</strong><br />Collisions cost 10 HP. Green drops restore 20 HP.</p>
+							</div>
+						</div>
+
+						<div class="enemy-list">
+							<article class="enemy-card normal">
+								<h3>Striker</h3>
+								<p>Red enemy. 3 health and a steady downward speed.</p>
+							</article>
+							<article class="enemy-card fast">
+								<h3>Fast enemy</h3>
+								<p>Yellow threat. Has 1 health and double the normal speed.</p>
+							</article>
+							<article class="enemy-card boss">
+								<h3>Boss</h3>
+								<p>Appears from level 5. 50 health and a massive shield bar.</p>
+							</article>
+						</div>
+					</div>
+				</section>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<h2 class="major">Ready for launch</h2>
+					<p>Run <code>main.py</code> with Python and Pygame to enter the sector. Survive as long as possible, collect <span class="powerup-key">green repair drops</span>, and prepare for the level 5 boss.</p>
+					<ul class="actions">
+						<li><a href="generic.html" class="button primary">About the game</a></li>
+						<li><a href="#mission" class="button">Mission brief</a></li>
+					</ul>
+					<ul class="copyright">
+						<li>&copy; Galaxy Defender X.</li><li>Built with Pygame</li>
+					</ul>
+				</div>
+			</section>
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
