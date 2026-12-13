@@ -305,3 +305,183 @@ kbd {
 		min-height: 18em;
 	}
 }
+
+/* LED Desk Lamp production project */
+.lamp-page {
+	--lamp-green: #147d72;
+	--lamp-sage: #edf3ef;
+	--lamp-dark: #173c35;
+	--lamp-gold: #f3c96b;
+}
+
+.lamp-page body,
+body.lamp-page {
+	background: #f3f6f2;
+	color: #1e302b;
+}
+
+.lamp-page #header,
+.lamp-page #header.alt {
+	background: #173c35;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.lamp-page #header h1 a {
+	color: #ffffff;
+}
+
+.lamp-page #banner {
+	background:
+		radial-gradient(circle at 78% 30%, rgba(243, 201, 107, 0.30), transparent 18rem),
+		linear-gradient(135deg, #173c35 0%, #21685d 55%, #147d72 100%);
+}
+
+.lamp-page #banner p,
+.lamp-page #wrapper > header p {
+	color: #d8e8e2;
+}
+
+.lamp-page #banner h2,
+.lamp-page #wrapper > header h2,
+.lamp-page h2.major,
+.lamp-page h3.major {
+	color: #173c35;
+	border-bottom-color: rgba(20, 125, 114, 0.25);
+}
+
+.lamp-page .wrapper,
+.lamp-page .wrapper.style1,
+.lamp-page .wrapper.alt {
+	background-color: #edf3ef;
+}
+
+.lamp-page #footer {
+	background: #173c35;
+	color: #dce9e4;
+}
+
+.lamp-page #footer h2.major {
+	color: #ffffff;
+}
+
+.lamp-page body:before {
+	background: none;
+}
+
+.lamp-page .button.primary,
+.lamp-page input[type="submit"].primary {
+	background: #147d72;
+	color: #ffffff;
+	box-shadow: none;
+}
+
+.lamp-banner-icon {
+	align-items: center;
+	border: 2px solid rgba(243, 201, 107, 0.72);
+	border-radius: 50%;
+	box-shadow: 0 0 28px rgba(243, 201, 107, 0.18);
+	display: flex;
+	height: 5em;
+	justify-content: center;
+	margin: 0 auto 1.25em;
+	width: 5em;
+}
+
+.lamp-banner-icon:before {
+	background: #f3c96b;
+	border-radius: 50% 50% 42% 42%;
+	content: "";
+	height: 1.35em;
+	width: 2.2em;
+}
+
+.lamp-banner-icon:after {
+	background: #f3c96b;
+	bottom: 1.3em;
+	content: "";
+	height: 1.6em;
+	left: calc(50% - 0.18em);
+	position: relative;
+	width: 0.36em;
+}
+
+.lamp-media {
+	background: #ffffff;
+	border: 1px solid #d9e4dd;
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+.lamp-media img {
+	display: block;
+	width: 100%;
+}
+
+.lamp-page .mission-card,
+.lamp-page .enemy-card {
+	background: #ffffff;
+	border-color: #d9e4dd;
+}
+
+.lamp-page .mission-card .stat {
+	color: #147d72;
+}
+
+.process-track {
+	counter-reset: step;
+	display: grid;
+	gap: 1em;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.process-step {
+	background: #ffffff;
+	border: 1px solid #d9e4dd;
+	border-radius: 8px;
+	padding: 1.25em;
+	position: relative;
+}
+
+.process-step:before {
+	align-items: center;
+	background: #147d72;
+	border-radius: 50%;
+	color: #ffffff;
+	content: counter(step);
+	counter-increment: step;
+	display: flex;
+	font-size: 0.78em;
+	font-weight: 800;
+	height: 2em;
+	justify-content: center;
+	position: absolute;
+	right: 1em;
+	top: 1em;
+	width: 2em;
+}
+
+.process-step h3 {
+	border: 0;
+	color: #173c35;
+	margin: 0 0 0.55em;
+	padding-right: 2.5em;
+}
+
+.lamp-page table {
+	background: #ffffff;
+}
+
+.lamp-page table th {
+	background: #173c35;
+	color: #ffffff;
+}
+
+.lamp-page table tbody tr:nth-child(2n + 1) {
+	background: #edf3ef;
+}
+
+@media screen and (max-width: 736px) {
+	.process-track {
+		grid-template-columns: 1fr;
+	}
+}

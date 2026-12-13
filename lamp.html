@@ -1,0 +1,182 @@
+<!DOCTYPE HTML>
+<html class="lamp-page">
+	<head>
+		<title>LED Desk Lamp Production Line</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/galaxy.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="lamp-page is-preload">
+		<div id="page-wrapper">
+			<header id="header" class="alt">
+				<h1><a href="lamp.html">LED Lamp Production</a></h1>
+				<nav><a href="#menu">Menu</a></nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Menu</h2>
+					<ul class="links">
+						<li><a href="index.html">Galaxy Defender X</a></li>
+						<li><a href="#overview">Overview</a></li>
+						<li><a href="#process">Production Process</a></li>
+						<li><a href="#mes">MES Features</a></li>
+						<li><a href="#run">Run the Project</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="banner">
+				<div class="inner">
+					<div class="lamp-banner-icon" aria-hidden="true"></div>
+					<h2>LED Desk Lamp Production Line</h2>
+					<p>A Python manufacturing execution system for bedside-lamp assembly and quality control</p>
+				</div>
+			</section>
+
+			<section id="wrapper">
+				<section id="overview" class="wrapper spotlight style1">
+					<div class="inner">
+						<div class="lamp-media">
+							<img src="images/led_bedside_lamp.gif" alt="Animated LED bedside lamp production line" />
+						</div>
+						<div class="content">
+							<h2 class="major">Project overview</h2>
+							<p>This project simulates the complete production of an LED bedside lamp using Python. It models component manufacturing, quality inspection, assembly, final quality control, electrical testing, packaging, and shipment.</p>
+							<p>Each finished lamp uses a <strong>base</strong>, <strong>stem</strong>, <strong>LED module</strong>, and <strong>shade</strong>. The production system records live status, rejected items, work orders, and lamp genealogy.</p>
+						</div>
+					</div>
+				</section>
+
+				<section id="process" class="wrapper alt style1">
+					<div class="inner">
+						<h2 class="major">Production process</h2>
+						<div class="process-track">
+							<article class="process-step">
+								<h3>Manufacture</h3>
+								<p>Manufacture the base, stem, LED module, and shade. Each component receives a serial number and quality state.</p>
+							</article>
+							<article class="process-step">
+								<h3>Inspect</h3>
+								<p>Run each component through quality control. Defective parts are rejected and removed from the acceptable component bins.</p>
+							</article>
+							<article class="process-step">
+								<h3>Assembly</h3>
+								<p>Collect one good part of every type and assemble a complete bedside lamp.</p>
+							</article>
+							<article class="process-step">
+								<h3>Test and pack</h3>
+								<p>Perform final inspection and an electrical test. Passed lamps are packaged and recorded as shipped products.</p>
+							</article>
+						</div>
+
+						<div class="mission-grid">
+							<div class="mission-card">
+								<span class="stat">4</span>
+								<p><strong>Tracked components</strong><br />Base, stem, LED module, and shade.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">7</span>
+								<p><strong>Main line stages</strong><br />Make, quality control, bin, assembly, final QC, electrical test, and packaging.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">MES</span>
+								<p><strong>Production management</strong><br />Work orders, live counters, genealogy, rejections, and report export.</p>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="mes" class="wrapper spotlight style2">
+					<div class="inner">
+						<div class="content">
+							<h2 class="major">MES and HMI</h2>
+							<p>The HMI uses a light manufacturing-control interface with live line stages, packaged-lamp totals, rejection counts, and yield. Work orders run sequentially and unfinished orders can be reported as partial production.</p>
+							<div class="enemy-list">
+								<article class="enemy-card">
+									<h3>Work Orders</h3>
+									<p>Editable targets, lamp variants, built-in recipes, and locally saved recipes.</p>
+								</article>
+								<article class="enemy-card">
+									<h3>Quality Log</h3>
+									<p>Reject history identifies the item, station, rejection reason, and timestamp.</p>
+								</article>
+								<article class="enemy-card">
+									<h3>Genealogy</h3>
+									<p>Packaged lamps link to component serials, variants, machine IDs, and timestamps.</p>
+								</article>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section class="wrapper spotlight style3">
+					<div class="inner">
+						<a href="#run" class="image"><img src="images/pic04.jpg" alt="Manufacturing workspace" /></a>
+						<div class="content">
+							<h2 class="major">Quality control</h2>
+							<p>The simulation applies defect variation at component manufacture and assembly stages. Every rejection is counted and explained, while accepted lamps proceed through final inspection and electrical testing.</p>
+							<div class="table-wrapper">
+								<table>
+									<thead>
+										<tr><th>Check</th><th>Failure reason</th></tr>
+									</thead>
+									<tbody>
+										<tr><td>Component QC</td><td>Defective component</td></tr>
+										<tr><td>Final inspection</td><td>Missing component or assembly defect</td></tr>
+										<tr><td>Electrical test</td><td>LED module failed to power on</td></tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<section id="run" class="wrapper alt style1">
+					<div class="inner">
+						<h2 class="major">Run the project</h2>
+						<p>The production project is a Python desktop simulation. Start the production HMI, run the backend, execute tests, or generate the animated line.</p>
+						<div class="mission-grid">
+							<div class="mission-card">
+								<span class="stat">HMI</span>
+								<p><code>python hmi.py</code><br />Start and stop production from the graphical interface.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">Backend</span>
+								<p><code>python prod.py</code><br />Run the console production simulation.</p>
+							</div>
+							<div class="mission-card">
+								<span class="stat">Tests</span>
+								<p><code>python -m unittest discover -s tests -v</code><br />Verify MES and reporting behavior.</p>
+							</div>
+						</div>
+						<ul class="actions" style="margin-top: 2em;">
+							<li><a href="index.html" class="button primary">View the Game Project</a></li>
+							<li><a href="#overview" class="button">Back to Overview</a></li>
+						</ul>
+					</div>
+				</section>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<h2 class="major">Manufacturing Summary</h2>
+					<p>The finished lamps are traceable, quality-tested products. Production records remain in memory for the current application session and are available in an exported PDF report.</p>
+					<ul class="copyright">
+						<li>&copy; LED Desk Lamp Production Line.</li><li>Python Manufacturing Simulation</li>
+					</ul>
+				</div>
+			</section>
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
